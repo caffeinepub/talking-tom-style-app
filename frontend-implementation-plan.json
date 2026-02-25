@@ -1,0 +1,165 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Talking Tom-style Interactive Character App",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Generate and render a friendly cartoon-style interactive character with expressive features",
+      "acceptanceCriteria": [
+        "Character is visually appealing and cartoon-style",
+        "Face includes large expressive eyes and a clearly visible mouth area",
+        "Character asset is rendered in the app as the central interactive element"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Character.tsx",
+          "operation": "create",
+          "description": "Create a Character component that renders the generated character image (frontend/public/assets/generated/character-idle.dim_400x500.png) as the central interactive element with large expressive eyes and visible mouth area. Use absolute positioning and layering to support animation overlays."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create the Home page that displays the Character component prominently in the center of the screen. Wire the generated background image (frontend/public/assets/generated/app-bg.dim_1200x800.png) as the page background."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the main App component to render the Home page as the default route, removing any placeholder content and ensuring the character is the focal point of the application."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement idle animation loop with breathing, blinking, and body sway",
+      "acceptanceCriteria": [
+        "Character blinks at random intervals (every 2–5 seconds)",
+        "Subtle body sway or breathing animation plays continuously",
+        "Idle animation loops smoothly without visible jumps"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Character.tsx",
+          "operation": "modify",
+          "description": "Add idle animation logic using React useEffect and CSS animations: implement random blinking intervals (every 2–5 seconds), continuous breathing scale animation (scale 1.0 to 1.02), and gentle body sway using CSS transforms. Ensure animations loop seamlessly."
+        },
+        {
+          "path": "frontend/src/styles/character-animations.css",
+          "operation": "create",
+          "description": "Define CSS keyframe animations for idle state: breathing (subtle scale), body sway (translate Y), and blink (opacity on eyelid overlay). Use smooth easing functions and infinite loop durations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Trigger reaction animation on character click with mouth movement, eye widening, and bounce",
+      "acceptanceCriteria": [
+        "Clicking the character triggers a mouth open/close animation (2–4 cycles)",
+        "Eyes briefly widen on click",
+        "Character jiggles or bounces visually on each click",
+        "Multiple clicks in quick succession each trigger the animation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Character.tsx",
+          "operation": "modify",
+          "description": "Add onClick handler that triggers a reaction animation sequence: mouth open/close cycles (2–4 times), eye widening effect, and bounce/jiggle animation using CSS class toggling. Allow multiple rapid clicks to queue or restart animations."
+        },
+        {
+          "path": "frontend/src/styles/character-animations.css",
+          "operation": "modify",
+          "description": "Add CSS keyframes for reaction animations: mouth-talk (scaling mouth region), eye-widen (scale transform on eye overlays), and character-bounce (translateY spring effect). Set durations to 0.5–1.5 seconds per cycle."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Display floating emoji and particle effects on character interaction",
+      "acceptanceCriteria": [
+        "Clicking the character spawns 2–4 floating emoji or particle effects near the click point",
+        "Particles animate upward and fade out smoothly",
+        "Effects are varied (hearts, stars, musical notes, etc.) and feel playful"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ParticleEffect.tsx",
+          "operation": "create",
+          "description": "Create a ParticleEffect component that renders emoji particles (hearts, stars, musical notes) at given coordinates. Implement upward float animation with fade-out using CSS transforms and opacity transitions."
+        },
+        {
+          "path": "frontend/src/components/Character.tsx",
+          "operation": "modify",
+          "description": "Integrate ParticleEffect component: on click, spawn 2–4 particle instances at the click position with random emoji types and slight position variation. Use React state to manage active particles and auto-remove them after animation completes."
+        },
+        {
+          "path": "frontend/src/styles/particle-effects.css",
+          "operation": "create",
+          "description": "Define CSS keyframes for particle animations: float upward (translateY -100px over 1–1.5 seconds) and fade out (opacity 1 to 0). Use ease-out timing for natural motion."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add interactive action buttons that trigger distinct character reactions",
+      "acceptanceCriteria": [
+        "At least 3 action buttons are visible on screen (e.g., Feed, Play, Poke)",
+        "Each button triggers a visually distinct character animation",
+        "Buttons have clear, readable labels and are touch-friendly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ActionButtons.tsx",
+          "operation": "create",
+          "description": "Create an ActionButtons component with three action buttons (Feed, Play, Poke). Each button has a clear label, rounded bubbly styling, and an onClick handler that triggers a callback with the action type. Ensure buttons are touch-friendly (min 44x44px tap targets)."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Integrate ActionButtons component below the Character component. Wire button callbacks to trigger distinct character animations (Feed: eating motion, Play: jumping, Poke: surprised reaction) via state passed to Character."
+        },
+        {
+          "path": "frontend/src/components/Character.tsx",
+          "operation": "modify",
+          "description": "Add support for action-specific animations: accept a prop for current action type and trigger corresponding animation sequences (Feed: mouth chewing, Play: repeated bounce, Poke: shake and eye widen). Use CSS class toggling for animation control."
+        },
+        {
+          "path": "frontend/src/styles/character-animations.css",
+          "operation": "modify",
+          "description": "Add CSS keyframes for action-specific animations: eating (mouth scale with chew rhythm), jumping (large translateY bounce), and poke-reaction (horizontal shake with rotation). Set distinct durations and easing for each action."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Design a vibrant, playful visual theme with bright colors and bubbly UI elements",
+      "acceptanceCriteria": [
+        "Background uses a bright, cheerful color (not blue or purple)",
+        "All UI elements use rounded corners and a bubbly, child-friendly aesthetic",
+        "Typography is bold and friendly",
+        "Character occupies the dominant portion of the screen"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to apply a vibrant, playful theme: set bright cheerful background using the generated background image (frontend/public/assets/generated/app-bg.dim_1200x800.png) or warm yellow-to-orange gradient fallback. Define bold, friendly font-family (e.g., Quicksand, Nunito) as default typography."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with playful design tokens: add bright saturated colors (warm yellow, mint green, coral pink), increase default border radius for bubbly UI elements (rounded-xl, rounded-2xl), and configure bold font weights for headings."
+        },
+        {
+          "path": "frontend/src/components/ActionButtons.tsx",
+          "operation": "modify",
+          "description": "Apply bubbly styling to action buttons: use rounded-full or rounded-2xl borders, bright saturated background colors, bold text, and subtle drop shadows. Ensure buttons feel playful and child-friendly."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Adjust layout to center the Character component prominently, occupying 60–70% of viewport height. Position ActionButtons below the character with adequate spacing. Ensure the background image (frontend/public/assets/generated/app-bg.dim_1200x800.png) covers the entire viewport."
+        }
+      ]
+    }
+  ]
+}

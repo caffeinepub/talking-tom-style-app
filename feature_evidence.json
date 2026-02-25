@@ -1,0 +1,125 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-generate-a-friendly-cartoon-style-interactive-character-illustration-based-on-the-user-s-uploaded-image-rendered-as-a-full-body-or-bust-character-with-a-clearly-visible-face-large-expressive-eyes-and-an-animated-mouth-that-can-open-and-close",
+      "featureTitle": "Generate a friendly, cartoon-style interactive character illustration based on the user's uploaded image, rendered as a full-body or bust character with a clearly visible face, large expressive eyes, and an animated mouth that can open and close.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Character.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-idle-animation-loop-for-the-character-subtle-breathing-blinking-and-slight-body-sway-so-the-character-feels-alive-even-when-the-user-is-not-interacting",
+      "featureTitle": "Implement an idle animation loop for the character — subtle breathing, blinking, and slight body sway — so the character feels alive even when the user is not interacting.",
+      "files": [
+        "frontend/src/components/Character.tsx",
+        "frontend/src/styles/character-animations.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-when-the-user-clicks-or-taps-on-the-character-trigger-a-reaction-animation-the-character-s-mouth-opens-and-closes-simulating-speech-eyes-widen-briefly-and-the-character-bounces-or-jiggles-each-click-should-trigger-a-fresh-reaction-cycle",
+      "featureTitle": "When the user clicks or taps on the character, trigger a reaction animation: the character's mouth opens and closes (simulating speech), eyes widen briefly, and the character bounces or jiggles. Each click should trigger a fresh reaction cycle.",
+      "files": [
+        "frontend/src/components/Character.tsx",
+        "frontend/src/styles/character-animations.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-on-screen-visual-feedback-effects-e-g-floating-emoji-star-bursts-or-heart-particles-emanating-from-the-character-when-the-user-interacts-with-it",
+      "featureTitle": "Display on-screen visual feedback effects (e.g., floating emoji, star bursts, or heart particles) emanating from the character when the user interacts with it.",
+      "files": [
+        "frontend/src/components/Character.tsx",
+        "frontend/src/components/ParticleEffect.tsx",
+        "frontend/src/styles/particle-effects.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-interactive-accessory-buttons-or-action-buttons-e-g-feed-play-poke-on-the-screen-that-each-trigger-a-distinct-character-reaction-animation-and-visual-effect-when-pressed",
+      "featureTitle": "Add interactive accessory buttons or action buttons (e.g., Feed, Play, Poke) on the screen that each trigger a distinct character reaction animation and visual effect when pressed.",
+      "files": [
+        "frontend/src/components/ActionButtons.tsx",
+        "frontend/src/components/Character.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/styles/character-animations.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-vibrant-playful-visual-theme-bright-saturated-background-e-g-warm-yellow-or-mint-green-rounded-bubbly-ui-elements-bold-friendly-typography-and-a-layout-that-centers-the-character-prominently-on-screen-with-action-buttons-below-or-around-it",
+      "featureTitle": "Design a vibrant, playful visual theme: bright saturated background (e.g., warm yellow or mint green), rounded bubbly UI elements, bold friendly typography, and a layout that centers the character prominently on screen with action buttons below or around it.",
+      "files": [
+        "frontend/src/components/ActionButtons.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/Home.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

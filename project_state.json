@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Interactive Talking Tom-style character app built in React. Features an animated character based on a user-uploaded image that responds to clicks/interactions with mouth movements, visual feedback, and playful animations.",
+  "architectural_notes": [
+    "React-based app with animated character using CSS animations or a canvas/SVG approach",
+    "User-uploaded image used as the character asset"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cute cartoon-style friendly animal character with large expressive eyes, rosy cheeks, small round nose, and a clearly visible open/closed mouth, shown in a front-facing bust or full-body pose with arms visible, on a transparent background (character-idle.dim_400x500.png)\n- Bright cheerful app background with soft gradient, subtle cloud or star patterns, warm yellow-to-orange tones (app-bg.dim_1200x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-generate-a-friendly-cartoon-style-interactive-character-illustration-based-on-the-user-s-uploaded-image-rendered-as-a-full-body-or-bust-character-with-a-clearly-visible-face-large-expressive-eyes-and-an-animated-mouth-that-can-open-and-close",
+      "title": "Generate a friendly, cartoon-style interactive character illustration based on the user's uploaded image, rendered as a full-body or bust character with a clearly visible face, large expressive eyes, and an animated mouth that can open and close.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-idle-animation-loop-for-the-character-subtle-breathing-blinking-and-slight-body-sway-so-the-character-feels-alive-even-when-the-user-is-not-interacting",
+      "title": "Implement an idle animation loop for the character — subtle breathing, blinking, and slight body sway — so the character feels alive even when the user is not interacting.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-or-taps-on-the-character-trigger-a-reaction-animation-the-character-s-mouth-opens-and-closes-simulating-speech-eyes-widen-briefly-and-the-character-bounces-or-jiggles-each-click-should-trigger-a-fresh-reaction-cycle",
+      "title": "When the user clicks or taps on the character, trigger a reaction animation: the character's mouth opens and closes (simulating speech), eyes widen briefly, and the character bounces or jiggles. Each click should trigger a fresh reaction cycle.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-on-screen-visual-feedback-effects-e-g-floating-emoji-star-bursts-or-heart-particles-emanating-from-the-character-when-the-user-interacts-with-it",
+      "title": "Display on-screen visual feedback effects (e.g., floating emoji, star bursts, or heart particles) emanating from the character when the user interacts with it.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-interactive-accessory-buttons-or-action-buttons-e-g-feed-play-poke-on-the-screen-that-each-trigger-a-distinct-character-reaction-animation-and-visual-effect-when-pressed",
+      "title": "Add interactive accessory buttons or action buttons (e.g., Feed, Play, Poke) on the screen that each trigger a distinct character reaction animation and visual effect when pressed.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-vibrant-playful-visual-theme-bright-saturated-background-e-g-warm-yellow-or-mint-green-rounded-bubbly-ui-elements-bold-friendly-typography-and-a-layout-that-centers-the-character-prominently-on-screen-with-action-buttons-below-or-around-it",
+      "title": "Design a vibrant, playful visual theme: bright saturated background (e.g., warm yellow or mint green), rounded bubbly UI elements, bold friendly typography, and a layout that centers the character prominently on screen with action buttons below or around it.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Animated interactive character that responds to user clicks",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Mouth movement animations synced to interactions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Visual feedback effects on character interaction",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Playful idle and reaction animations for the character",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Talking Tom Style App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

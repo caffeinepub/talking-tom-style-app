@@ -1,0 +1,130 @@
+{
+  "kind": "build_request",
+  "title": "Talking Tom-style Interactive Character App",
+  "projectName": "Talking Buddy",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Generate a friendly, cartoon-style interactive character illustration based on the user's uploaded image, rendered as a full-body or bust character with a clearly visible face, large expressive eyes, and an animated mouth that can open and close.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "i want to make an app like talking tom using below image"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Character is visually appealing and cartoon-style",
+        "Face includes large expressive eyes and a clearly visible mouth area",
+        "Character asset is rendered in the app as the central interactive element"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement an idle animation loop for the character — subtle breathing, blinking, and slight body sway — so the character feels alive even when the user is not interacting.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Character blinks at random intervals (every 2–5 seconds)",
+        "Subtle body sway or breathing animation plays continuously",
+        "Idle animation loops smoothly without visible jumps"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "When the user clicks or taps on the character, trigger a reaction animation: the character's mouth opens and closes (simulating speech), eyes widen briefly, and the character bounces or jiggles. Each click should trigger a fresh reaction cycle.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "responds to user clicks and interactions",
+          "Mouth movement animations synced to interactions"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the character triggers a mouth open/close animation (2–4 cycles)",
+        "Eyes briefly widen on click",
+        "Character jiggles or bounces visually on each click",
+        "Multiple clicks in quick succession each trigger the animation"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Display on-screen visual feedback effects (e.g., floating emoji, star bursts, or heart particles) emanating from the character when the user interacts with it.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Visual feedback effects on character interaction"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the character spawns 2–4 floating emoji or particle effects near the click point",
+        "Particles animate upward and fade out smoothly",
+        "Effects are varied (hearts, stars, musical notes, etc.) and feel playful"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add interactive accessory buttons or action buttons (e.g., Feed, Play, Poke) on the screen that each trigger a distinct character reaction animation and visual effect when pressed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Playful idle and reaction animations for the character"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 3 action buttons are visible on screen (e.g., Feed, Play, Poke)",
+        "Each button triggers a visually distinct character animation",
+        "Buttons have clear, readable labels and are touch-friendly"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Design a vibrant, playful visual theme: bright saturated background (e.g., warm yellow or mint green), rounded bubbly UI elements, bold friendly typography, and a layout that centers the character prominently on screen with action buttons below or around it.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Background uses a bright, cheerful color (not blue or purple)",
+        "All UI elements use rounded corners and a bubbly, child-friendly aesthetic",
+        "Typography is bold and friendly",
+        "Character occupies the dominant portion of the screen"
+      ]
+    }
+  ],
+  "constraints": [
+    "All animations must be implemented purely in the frontend using CSS/React animations or React Three Fiber — no backend involvement for character interactions.",
+    "Do not edit any files under frontend/src/hooks/ or frontend/src/components/ui."
+  ],
+  "nonGoals": [
+    "Audio playback or text-to-speech functionality",
+    "Saving interaction state to the backend",
+    "User accounts or authentication",
+    "Multiplayer or social features"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cute cartoon-style friendly animal character with large expressive eyes, rosy cheeks, small round nose, and a clearly visible open/closed mouth, shown in a front-facing bust or full-body pose with arms visible, on a transparent background (character-idle.dim_400x500.png)",
+      "Bright cheerful app background with soft gradient, subtle cloud or star patterns, warm yellow-to-orange tones (app-bg.dim_1200x800.png)"
+    ],
+    "edits": []
+  }
+}

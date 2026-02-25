@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Root application component that renders the Home page as the sole view with no routing needed.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder hooks file — no backend queries are needed for this purely frontend interactive app.",
+  "frontend/src/pages/Home.tsx": "Main page orchestrating the full Talking Tom-style experience: manages action state, particle spawning/cleanup, and wires Character and ActionButtons together with a header and footer.",
+  "frontend/src/components/Character.tsx": "Animated interactive character component rendering the generated character image with idle breathing/sway, random blinking, click-triggered bounce/reaction animations, mouth/eye overlays, and glow effects.",
+  "frontend/src/components/ActionButtons.tsx": "Three action buttons (Feed, Play, Poke) with bubbly styling, emoji icons, and callbacks that trigger distinct character animations and particle effects.",
+  "frontend/src/components/ParticleEffect.tsx": "Individual floating emoji particle component that animates upward with drift and fades out, then calls onComplete to remove itself from state.",
+  "frontend/src/styles/character-animations.css": "CSS keyframe animations for the character: idle breathing/sway, random blink, click bounce, jump, poke shake, eating motion, mouth talking, eye widening, and glow pulse.",
+  "frontend/src/styles/particle-effects.css": "CSS keyframe animation for floating emoji particles that rise upward with horizontal drift and fade out smoothly.",
+  "frontend/src/index.css": "Global styles with a warm yellow-orange OKLCH color system, Nunito font import, full app layout (header/main/footer/particles layer), character stage, action button variants, and footer branding.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Nunito font family, playful border radius tokens, bubbly box shadow utilities, and the full OKLCH color token system."
+}

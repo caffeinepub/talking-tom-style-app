@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no implementation, serving as a placeholder backend canister.",
+  "feature_evidence.json": "Feature evidence report mapping each product feature (character generation, idle animations, click reactions, particles, action buttons) to their implementing source files and test IDs.",
+  "frontend-file-summaries.txt": "JSON document providing one-line descriptions of each frontend source file for build planning reference.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom property color tokens for both light and dark themes used throughout the app.",
+  "frontend/index.html": "HTML entry point that mounts the React app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that simply renders the Home page and imports global CSS.",
+  "frontend/src/components/ActionButtons.tsx": "Renders Feed, Play, and Poke action buttons with emoji icons that fire position-aware callbacks to trigger character animations and particle effects.",
+  "frontend/src/components/Character.tsx": "Interactive character component with idle breathing/sway, randomized blinking, action-mapped CSS animations, and overlays for mouth talking, eye widening, and glow effects on interaction.",
+  "frontend/src/components/ParticleEffect.tsx": "Single floating emoji particle that animates upward with random drift and size, then calls onComplete after ~1.4 seconds to remove itself from state.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that creates and caches an ICP backend actor, recreating it when the Internet Identity changes and invalidating dependent queries accordingly.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context provider and hook for Internet Identity authentication, managing AuthClient lifecycle, login/logout, and exposing identity and login status to the component tree.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder module indicating no backend queries are needed for this purely frontend application.",
+  "frontend/src/index.css": "Global CSS file that imports Nunito font, sets up Tailwind directives, defines CSS custom properties for a playful warm color palette (light and dark modes), and styles the app layout including header, background, footer, and character stage.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider and InternetIdentityProvider, then mounts it to the DOM root.",
+  "frontend/src/pages/Home.tsx": "Main Home page component that manages character action state and particle effects, rendering the app layout with a header, animated Character, ActionButtons, ParticleEffect overlays, and a footer.",
+  "frontend/src/styles/character-animations.css": "Defines all CSS keyframe animations for the character including idle breathing/sway/blink, reaction animations (bounce, jump, poke, eat), mouth talking, eye widening, and glow pulse, along with applied animation classes per action state.",
+  "frontend/src/styles/particle-effects.css": "Defines the particle-float keyframe animation and the .particle utility class for floating emoji particle effects that rise and fade out on user interaction.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with Nunito font, oklch-based CSS variable colors, custom border radii, bubbly box shadows, and accordion keyframes, with typography, container-queries, and animate plugins enabled.",
+  "project_state.json": "Project state metadata describing the Talking Tom-style interactive character app, its implemented features (idle animation, click reactions, particle effects, action buttons, playful theme), required image assets, and architectural notes."
+}
